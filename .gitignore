@@ -1,0 +1,20 @@
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+
+# Dataset files with unresolved provenance or redistribution permission
+machine-learning/datasets/diabetes.csv
+machine-learning/datasets/diabetes_prediction_dataset.csv
+machine-learning/datasets/fake_bills.csv
+machine-learning/datasets/insurance.csv
